@@ -2,7 +2,7 @@
  The code in this sketch will not compile, as it referes to varables which have not yet been declared
  Please complete task 5 to get this to compile.
  */
- //6.a Erklæret red, green, og blue i det globale scope.
+//6.a Erklæret red, green, og blue i det globale scope.
 int red;
 int green;
 int blue;
@@ -34,13 +34,13 @@ void draw() {
 
   x = circleSize*counter;
   y = circleSize*rowCounter;
-  
+
   //Har lavet en conditional assignment så farverne ændrer sig per række.
   red   = (counter == 0) ? (int)random(256) : red;
   green = (counter == 0) ? (int)random(256) : green;
   blue  = (counter == 0) ? (int)random(256) : blue;
-  
-  
+
+
   fill(red, green, blue);
   ellipse(x, y, circleSize, circleSize);
 
